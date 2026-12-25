@@ -15,6 +15,8 @@ python3 -m http.server 8080
 
 Open `http://localhost:8080/` (Polish) or `http://localhost:8080/en/` (English). There is nothing to install and nothing to build.
 
+<img src="https://raw.githubusercontent.com/dawidolko/cv.dawidolko.pl/main/docs/readme/mobile.webp" alt="CV on a phone" width="300">
+
 ## Regenerate the PDFs
 
 Print both pages from the browser: Print, Save as PDF, A4, margins 11 mm / 12 mm, backgrounds enabled. Save them over `Dawid_Olko_CV_PL.pdf` and `Dawid_Olko_CV_EN.pdf`.
